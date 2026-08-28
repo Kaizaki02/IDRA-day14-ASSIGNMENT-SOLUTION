@@ -26,13 +26,17 @@ channels, and 4 weather conditions in 2025) using Matplotlib and Seaborn.
 - Bar chart: average order value by order channel
 - Histograms: delivery time and customer rating distributions
 - Correlation heatmap of key business metrics
+## How to Run
 
-## How to run
-1. Clone this repository.
-2. Install dependencies: `pip install pandas numpy matplotlib seaborn jupyter`
-3. Open `Food_Delivery_Visualization_Portfolio.ipynb` in Jupyter or upload it to
-   [Google Colab](https://colab.research.google.com/) along with `food_delivery_data.csv`.
-4. Run all cells.
+1. **Clone this repository** to your local machine.
+2. **Install dependencies**:
+   ```bash
+   pip install pandas numpy matplotlib seaborn jupyter
+   ```
+3. **Open the project**:
+   * **Locally**: Open `Food_Delivery_Visualization_Portfolio.ipynb` in Jupyter Notebook.
+   * **Cloud**: Upload the notebook to [Google Colab](https://colab.research.google.com/drive/1oZRyTFtGqDVFvDyJNcAYdDWCHqmwyZT6?usp=sharing) along with `food_delivery_data.csv`.
+4. **Run all cells** to generate the visualizations.
 
 ## Key findings
 See the **Summary of Key Findings** section at the end of the notebook for the full
